@@ -1,0 +1,27 @@
+{
+  "name": "メンダンキロク｜面談・保護者対応の記録",
+  "short_name": "メンダンキロク",
+  "description": "面談・電話・来校などで話したこと、家庭と学校の約束、次回の予定を家庭ごとに記録。守れていない約束や次回を一覧に。パスコードで暗号化して保存。",
+  "id": "/mendan-kiroku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#be185d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
